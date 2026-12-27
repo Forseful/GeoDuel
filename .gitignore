@@ -1,0 +1,7 @@
+.work/
+__pycache__/
+*.pyc
+.venv/
+*.zip
+.DS_Store
+Thumbs.db

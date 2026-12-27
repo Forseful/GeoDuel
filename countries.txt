@@ -1,0 +1,150 @@
+jp|Japan|Япония|Mount Fuji|snow
+it|Italy|Италия|Venice|city
+fr|France|Франция|Eiffel Tower|city
+de|Germany|Германия|Neuschwanstein Castle|forest
+be|Belgium|Бельгия|Grand-Place|city
+nl|Netherlands|Нидерланды|Kinderdijk|forest
+at|Austria|Австрия|Hallstatt|snow
+ch|Switzerland|Швейцария|Matterhorn|snow
+ie|Ireland|Ирландия|Cliffs of Moher|forest
+hu|Hungary|Венгрия|Hungarian Parliament Building|city
+pl|Poland|Польша|Kraków|city
+cz|Czech Republic|Чехия|Charles Bridge|city
+ua|Ukraine|Украина|Carpathian Mountains|forest
+ru|Russia|Россия|Lake Baikal|snow
+ee|Estonia|Эстония|Tallinn|city
+lv|Latvia|Латвия|Riga|city
+lt|Lithuania|Литва|Trakai Island Castle|forest
+bg|Bulgaria|Болгария|Rila|snow
+ro|Romania|Румыния|Bran Castle|forest
+fi|Finland|Финляндия|Saimaa|forest
+se|Sweden|Швеция|Stockholm|city
+no|Norway|Норвегия|Geirangerfjord|snow
+is|Iceland|Исландия|Kirkjufell|snow
+dk|Denmark|Дания|Nyhavn|city
+id|Indonesia|Индонезия|Mount Bromo|island
+vn|Vietnam|Вьетнам|Hạ Long Bay|island
+th|Thailand|Таиланд|Phi Phi Islands|island
+bd|Bangladesh|Бангладеш|Sundarbans|forest
+cn|China|Китай|Great Wall of China|forest
+sg|Singapore|Сингапур|Marina Bay Sands|city
+in|India|Индия|Taj Mahal|city
+mn|Mongolia|Монголия|Gobi Desert|desert
+kz|Kazakhstan|Казахстан|Charyn Canyon|desert
+tr|Turkey|Турция|Cappadocia|desert
+ae|United Arab Emirates|ОАЭ|Dubai|city
+qa|Qatar|Катар|Doha|city
+il|Israel|Израиль|Dead Sea|desert
+jo|Jordan|Иордания|Petra|desert
+eg|Egypt|Египет|Giza pyramid complex|desert
+ma|Morocco|Марокко|Marrakesh|desert
+ng|Nigeria|Нигерия|Lagos|city
+ke|Kenya|Кения|Maasai Mara|desert
+tz|Tanzania|Танзания|Mount Kilimanjaro|snow
+mg|Madagascar|Мадагаскар|Avenue of the Baobabs|island
+za|South Africa|ЮАР|Table Mountain|island
+na|Namibia|Намибия|Sossusvlei|desert
+au|Australia|Австралия|Sydney Opera House|city
+nz|New Zealand|Новая Зеландия|Milford Sound|snow
+ca|Canada|Канада|Moraine Lake|snow
+us|United States|США|Grand Canyon|desert
+mx|Mexico|Мексика|Chichen Itza|forest
+br|Brazil|Бразилия|Rio de Janeiro|island
+pe|Peru|Перу|Machu Picchu|forest
+ar|Argentina|Аргентина|Patagonia|snow
+cl|Chile|Чили|Torres del Paine National Park|snow
+co|Colombia|Колумбия|Cartagena, Colombia|city
+cu|Cuba|Куба|Havana|island
+jm|Jamaica|Ямайка|Montego Bay|island
+es|Spain|Испания|Barcelona|city
+pt|Portugal|Португалия|Porto|city
+gr|Greece|Греция|Santorini|island
+gb|United Kingdom|Великобритания|Tower Bridge|city
+al|Albania|Албания|Berat|island
+ba|Bosnia and Herzegovina|Босния и Герцеговина|Stari Most|forest
+hr|Croatia|Хорватия|Dubrovnik|island
+by|Belarus|Беларусь|Mir Castle Complex|forest
+si|Slovenia|Словения|Lake Bled|forest
+sk|Slovakia|Словакия|High Tatras|snow
+rs|Serbia|Сербия|Belgrade Fortress|city
+me|Montenegro|Черногория|Kotor|island
+mk|North Macedonia|Северная Македония|Lake Ohrid|forest
+md|Moldova|Молдова|Chișinău|forest
+cy|Cyprus|Кипр|Paphos|island
+lu|Luxembourg|Люксембург|Luxembourg City|city
+mt|Malta|Мальта|Valletta|island
+ge|Georgia|Грузия|Mount Kazbek|snow
+am|Armenia|Армения|Lake Sevan|snow
+az|Azerbaijan|Азербайджан|Baku|city
+kg|Kyrgyzstan|Кыргызстан|Issyk-Kul|snow
+tj|Tajikistan|Таджикистан|Pamir Mountains|snow
+uz|Uzbekistan|Узбекистан|Registan|desert
+tm|Turkmenistan|Туркменистан|Ashgabat|desert
+af|Afghanistan|Афганистан|Bamyan|snow
+pk|Pakistan|Пакистан|K2|snow
+np|Nepal|Непал|Annapurna|snow
+bt|Bhutan|Бутан|Paro Taktsang|forest
+lk|Sri Lanka|Шри-Ланка|Sigiriya|forest
+mv|Maldives|Мальдивы|Malé|island
+mm|Myanmar|Мьянма|Bagan|forest
+la|Laos|Лаос|Luang Prabang|forest
+kh|Cambodia|Камбоджа|Angkor Wat|forest
+ph|Philippines|Филиппины|Palawan|island
+my|Malaysia|Малайзия|Petronas Towers|city
+bn|Brunei|Бруней|Omar Ali Saifuddien Mosque|island
+kr|South Korea|Южная Корея|Seoul|city
+kp|North Korea|КНДР|Mount Paektu|snow
+ir|Iran|Иран|Isfahan|desert
+iq|Iraq|Ирак|Babylon|desert
+sa|Saudi Arabia|Саудовская Аравия|Riyadh|desert
+om|Oman|Оман|Muscat|desert
+ye|Yemen|Йемен|Socotra|island
+sy|Syria|Сирия|Damascus|desert
+lb|Lebanon|Ливан|Beirut|city
+kw|Kuwait|Кувейт|Kuwait Towers|city
+bh|Bahrain|Бахрейн|Manama|city
+dz|Algeria|Алжир|Algiers|desert
+tn|Tunisia|Тунис|Carthage|island
+ly|Libya|Ливия|Leptis Magna|desert
+sd|Sudan|Судан|Meroë|desert
+et|Ethiopia|Эфиопия|Lalibela|forest
+so|Somalia|Сомали|Mogadishu|desert
+ug|Uganda|Уганда|Lake Victoria|forest
+rw|Rwanda|Руанда|Kigali|forest
+bi|Burundi|Бурунди|Lake Tanganyika|forest
+dj|Djibouti|Джибути|Lake Assal (Djibouti)|desert
+zm|Zambia|Замбия|Victoria Falls|forest
+zw|Zimbabwe|Зимбабве|Great Zimbabwe|forest
+bw|Botswana|Ботсвана|Okavango Delta|desert
+ao|Angola|Ангола|Luanda|island
+mz|Mozambique|Мозамбик|Maputo|island
+mw|Malawi|Малави|Lake Malawi|forest
+mu|Mauritius|Маврикий|Le Morne Brabant|island
+cm|Cameroon|Камерун|Mount Cameroon|forest
+cd|Democratic Republic of the Congo|ДР Конго|Virunga National Park|forest
+gh|Ghana|Гана|Accra|island
+sn|Senegal|Сенегал|Dakar|island
+ci|Ivory Coast|Кот-д’Ивуар|Abidjan|city
+ml|Mali|Мали|Timbuktu|desert
+ne|Niger|Нигер|Niamey|desert
+td|Chad|Чад|Ennedi Plateau|desert
+bf|Burkina Faso|Буркина-Фасо|Ouagadougou|desert
+gn|Guinea|Гвинея|Conakry|forest
+bj|Benin|Бенин|Ganvie|forest
+ec|Ecuador|Эквадор|Cotopaxi|snow
+bo|Bolivia|Боливия|Salar de Uyuni|desert
+py|Paraguay|Парагвай|Asunción|forest
+uy|Uruguay|Уругвай|Montevideo|island
+ve|Venezuela|Венесуэла|Angel Falls|forest
+gy|Guyana|Гайана|Kaieteur Falls|forest
+gt|Guatemala|Гватемала|Tikal|forest
+cr|Costa Rica|Коста-Рика|Arenal Volcano|forest
+pa|Panama|Панама|Panama Canal|island
+hn|Honduras|Гондурас|Copán|forest
+sv|El Salvador|Сальвадор|Santa Ana Volcano|forest
+ni|Nicaragua|Никарагуа|Lake Nicaragua|island
+do|Dominican Republic|Доминиканская Республика|Santo Domingo|island
+ht|Haiti|Гаити|Citadelle Laferrière|island
+tt|Trinidad and Tobago|Тринидад и Тобаго|Port of Spain|island
+fj|Fiji|Фиджи|Suva|island
+pg|Papua New Guinea|Папуа — Новая Гвинея|Port Moresby|forest
