@@ -61,7 +61,8 @@ main{padding:16px 0;width:92vw}.stats{padding:9px 0}.stats>div{padding:0 13px;fo
 <style>[hidden]{display:none!important}
 #home{display:grid;grid-template-columns:1fr 1.22fr;align-items:center;text-align:left;gap:5%;min-height:calc(100svh - 80px);padding:30px 0}
 .intro h1{font-size:clamp(38px,4.6vw,65px);margin:14px 0 16px;line-height:1.04;font-weight:800;letter-spacing:-.043em}
-.intro h1 span,.kicker{color:var(--lime)}.kicker{font-size:13px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.intro h1 span{display:block;padding-left:1.35em}
+.kicker{color:var(--lime)}.kicker{font-size:13px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;display:flex;align-items:center;gap:10px}
 .kicker span{width:24px;height:2px;background:var(--lime)}
 .intro p{font-size:clamp(16px,1.4vw,19px);line-height:1.5;color:#bec6d9;margin:0}
 #earth{display:block;width:100%;margin:12px auto 0;max-width:460px}
@@ -142,7 +143,7 @@ main{padding:16px 0;width:92vw}.stats{padding:9px 0}.stats>div{padding:0 13px;fo
 <main id="home">
 <div class="intro">
  <div class="kicker"><span></span> <b id="totals"></b></div>
- <h1>Сравни страны<span>.</span></h1>
+ <h1>Сравни <span>страны</span></h1>
  <p>Выбери страну с большим значением.<br>Как долго продержишься без ошибок?</p>
  <canvas id="earth" width="920" height="780" aria-hidden="true"></canvas>
 </div>
